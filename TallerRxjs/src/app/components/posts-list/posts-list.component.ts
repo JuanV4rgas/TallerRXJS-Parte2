@@ -13,7 +13,6 @@ export class PostsListComponent {
   getReactionsCount(p: Post): number {
     const r = p.reactions as number | ReactionsObj;
     if (typeof r === 'number') return r;
-    // Si viene como objeto, mostramos "likes" como cantidad de reacciones útiles
     return r?.likes ?? 0;
   }
 }
